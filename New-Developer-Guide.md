@@ -19,9 +19,11 @@ Windows users can download this [installer](https://git-scm.com/downloads). When
 
 If you're new to the command line, [please complete this hands-on tutorial to get familiar with Git](https://try.github.io).
 
-There's a ton to know about git, but all you need for now are a few key commands.
+There's a ton to know about git, but all you need for now are a few key commands. First clone the repository.
+
 ```
-cd Documents/Trashtalk
+git clone https://github.com/openoakland/TrashTalk.git
+cd TrasthTalk
 ```
 Keep your master branch updated. Before you begin working, always run the following:
 ```
