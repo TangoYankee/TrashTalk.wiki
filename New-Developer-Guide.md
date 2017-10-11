@@ -22,8 +22,10 @@ If you're new to the command line, [please complete this hands-on tutorial to ge
 There's a ton to know about git, but all you need for now are a few key commands. First clone the repository.
 
 ```
-git clone https://github.com/openoakland/TrashTalk.git
+git clone https://github.com/YOUR_ACCOUNT_NAME/TrashTalk.git
 cd TrasthTalk
+git remote add upstream https://github.com/openoakland/TrashTalk.git
+git remote add origin https://github.com/YOUR_ACCOUNT/TrashTalk.git
 ```
 Keep your master branch updated. Before you begin working, always run the following:
 ```
