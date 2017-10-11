@@ -17,6 +17,8 @@ brew install git
 ```
 Windows users can download this [installer](https://git-scm.com/downloads). When you're done type 'git bash' into the start menu. This will open a terminal that you can use to download the files.
 
+If you're new to the command line, [please complete this hands-on tutorial to get familiar with Git](https://try.github.io).
+
 There's a ton to know about git, but all you need for now are a few key commands.
 ```
 cd Documents/Trashtalk
