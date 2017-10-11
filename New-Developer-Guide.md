@@ -23,7 +23,7 @@ There's a ton to know about git, but all you need for now are a few key commands
 
 ```
 git clone https://github.com/YOUR_ACCOUNT_NAME/TrashTalk.git
-cd TrasthTalk
+cd TrashTalk
 git remote add upstream https://github.com/openoakland/TrashTalk.git
 git remote add origin https://github.com/YOUR_ACCOUNT/TrashTalk.git
 ```
