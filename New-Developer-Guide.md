@@ -18,7 +18,9 @@ brew install git
 Windows users can download this [installer](https://git-scm.com/downloads). When you're done type 'git bash' into the start menu. This will open a terminal that you can use to download the files.
 
 There's a ton to know about git, but all you need for now are a few key commands.
-
+```
+cd Documents/Trashtalk
+```
 Keep your master branch updated. Before you begin working, always run the following:
 ```
 git pull upstream master
