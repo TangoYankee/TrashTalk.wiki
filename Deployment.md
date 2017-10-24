@@ -1,5 +1,7 @@
 Google Cloud Deployment
 
+https://cloud.google.com/appengine/docs/standard/python/getting-started/python-standard-env
+
 In the root directory for the app:
 
 1. Add app.yaml
