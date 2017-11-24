@@ -1,6 +1,6 @@
-# A Guide for Inexperienced Developers
+# A Guide for Junior Developers
 
-If you're not a dev by trade, here's some great info to help you get started contributing! For setting up the app on your local machine, see the README on the front of the repo!
+If you're learning how to code or need a hand learning new dev skills, here's some great info to help you get started contributing! For setting up the app on your local machine, see the README on the front of the repo!
 
 Keep your terminal open. We will add some files to the new 'projects' directory you just created. All 
 
