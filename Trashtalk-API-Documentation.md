@@ -1,6 +1,6 @@
 # Cleanups
 
-### GET `/api/v1/cleanups/`
+### GET `/api/v1/cleanups`
 * Returns first 20 cleanups
 * Returns list
 ```
@@ -37,7 +37,7 @@
     }
 ]
 ```
-### GET `/api/v1/cleanups/:id/`
+### GET `/api/v1/cleanups/:id`
 * Cleanup detail view
 
 ```
