@@ -1,5 +1,5 @@
-Documentation: https://documenter.getpostman.com/view/250019/RVfqoZWu
-Mock Server: https://53898b4c-066c-4490-bf8f-bfc73628985c.mock.pstmn.io (use with endpoints listed above and below)
+* Documentation: https://documenter.getpostman.com/view/250019/RVfqoZWu
+* Mock Server: https://53898b4c-066c-4490-bf8f-bfc73628985c.mock.pstmn.io (use with endpoints listed above and below)
 
 # Cleanups
 
