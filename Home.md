@@ -1,7 +1,7 @@
  # TrashTalk
 
  - About the project
- - [Dev Guide](CONTRIBUTE.md)
+ - [Dev Guide](https://github.com/openoakland/TrashTalk/blob/master/CONTRIBUTE.md)
  - Documentation
 
 ## About the Project
