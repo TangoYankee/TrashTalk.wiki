@@ -1,41 +1,26 @@
  # TrashTalk
 
- - About the project
- - [Dev Guide](https://github.com/openoakland/TrashTalk/blob/master/CONTRIBUTE.md)
- - Documentation
+ - [About the project](https://github.com/openoakland/TrashTalk/wiki#about-the-project)
+ - [New Developer Guider](https://github.com/openoakland/TrashTalk/wiki/New-Developer-Guide)
+ - [Contribution Guide](https://github.com/openoakland/TrashTalk/blob/master/CONTRIBUTE.md)
+ - [Project Issues](https://github.com/openoakland/TrashTalk/issues)
 
 ## About the Project
 
-Trash Talk is an app for organizing neighborhood cleanups and for graffiti abatement.
+Problem Scope:
+In 2016, Oakland Public Works collected nearly 29,000 piles of illegal trash. Over the last five years, the city has expierienced an 85% increase in illegal dumping activity. These sites negatively impact the health of the public, the integrity of the environment, and the strength of the local economy. 
 
-Goal is to develop a web application that finds anyone interested in a specified geographical area, with the ability to communicate "scheduled cleanups".
+Mission: Provide a medium for Oakland Residents to organize Cleanups of illegal dumping sites in their neighborhoods. 
 
-Trashtalk.com will act as a liaison between: Oakland's Department of Public Works and the Oakland Adopt-A Volunteer Program...fueled by community leaders starting cleanups within their community (or defined areas/location of interest)
+Vision: Become a trusted tool Oaklanders use to foster a sense of community and an ownership of their local place.
 
-In order to act as an integrator, TrashTalk will need to manage a datastore of cleanup events and volunteers.  It also needs to message interested individual neighbors using seeclickfix.com via the seeclickfix API v2.  This is where coding help is requested.   We need help:
-==> Using the API to collect ID tokens of people 'watching" an area that will host a cleanup
-==> Writing the queries to find those individuals
-==> Writing and addressing the clean up invitations to those individuals via the API
-==> Creating tables for the ID tokens and the real contact info
-==> Managing this info to send to the City of Oakland's Adopt-a-site and Volunteer hours apps
+Goals:
+ 1. Create a database which manages information on volunteers and cleanups
+ 2. Protect volunteer privacy by ensuring information is only used by those who need it, in order to serve the needs of the volunteers. 
+ 3. Design a single-page site that can be used on both mobile and desktop
+ 4. Implement a feedback process to continually improve user experience accross diverse demographics
+ 5. Integrate with Public Works so they can support TrashTalk volunteers with equipment and other government resources
+ 
+## Collaboration Strategy
 
-Information on the Seeclickfix API is available here:
-
-http://dev.seeclickfix.com/ & https://github.com/SeeClickFix/dev.seeclickfix.com
-
-
-Other areas that will need to inherently be developed are:
-==> A database umbrella based off the seeclickfix api
-==> Page listing of "Clean-up Sites Near You" (with a JOIN feature)
-==> Geofencing/Geomapping feature for linking an individual with a service area preference
-
-Also … making a Mobile app and Website to help users navigate this information
-Registration feature for smart phones  (i.e. QRcode 'neighborhood registration' feature -- Version 2)
-
-Architectural approach
-
-Trash Talk will be both a Mobile App and a web site so as to provide wide demographic coverage for all citizens regardless of age and social and economic status.  Seniors and low income students still use web sites first or exclusively so a fully functional web site for the application is necessary.
-
-Because this is a utility for the community, and it will be supported by less technical personnel, a serverless architecture is probably best to reduce the management requirements for the backend. We plan to use a website proxy for desktop users, that connects to the application logic.  That would be best provided by a cloud service such as Google App Engine or AWS Lambda.  Assistance in setting up Google App Engine would very helpful and could be a Day 0 activity.  
-
-The proxy web site could be set up via Google Sites or services such as Wix or Square, separating the design and UX components from the backend application logic.
+TrashTalk primarily utilizes GitHub and Slack to communicate and contribute to the project. To get started please refer to the contribution guide in the source code, CONTRIBUTE.md. Refer to the Issues page to find problems that require attention.
